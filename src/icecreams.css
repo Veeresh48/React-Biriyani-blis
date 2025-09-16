@@ -1,0 +1,35 @@
+.menu-card {
+  border-radius: 15px;
+  transition: transform 0.2s ease-in-out;
+  overflow: hidden;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.card-img-top {
+  height: 100px;
+  object-fit: cover;
+  border-bottom: 2px solid #ddd;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 1rem;
+  margin: 8px 0;
+}
+
+.btn {
+  width: 100%;
+  font-weight: 600;
+  border-radius: 8px;
+}

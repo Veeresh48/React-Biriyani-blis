@@ -1,0 +1,22 @@
+.aboutus-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem;
+  background-color: #fff8f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.aboutus-title {
+  text-align: center;
+  color: #d84315;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.aboutus-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #555;
+}
